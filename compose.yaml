@@ -1,0 +1,12 @@
+services:
+  server:
+    image: custom-server:1.0.0
+    environment:
+      SERVER_PROTOCOL: "${SERVER_PROTOCOL:-https-auto}"
+      TLS_CERT_PATH: /app/certs/localhost.pem
+      TLS_KEY_PATH: /app/certs/localhost-key.pem
+    ports:
+      - "${SERVER_BIND_IP:-127.0.0.1}:8443:8443"
+    volumes:
+      - ./certs:/app/certs:ro
+      - ./downloads:/app/downloads:ro

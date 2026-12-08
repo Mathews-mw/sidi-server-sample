@@ -1,0 +1,23 @@
+{
+	"$schema": "https://www.schemastore.org/tsconfig",
+	"_version": "24.0.0",
+
+	"compilerOptions": {
+		"lib": ["es2024", "ESNext.Array", "ESNext.Collection", "ESNext.Iterator", "ESNext.Promise"],
+		"module": "ESNext",
+		"target": "es2024",
+		"strict": true,
+		"esModuleInterop": true,
+		"skipLibCheck": true,
+		"emitDecoratorMetadata": true,
+		"experimentalDecorators": true,
+		"moduleResolution": "Bundler",
+		"outDir": "./build",
+		"rootDir": "./",
+		"types": ["node"],
+		"baseUrl": ".",
+		"paths": {
+			"@/*": ["./src/*", "./prisma/*"]
+		}
+	}
+}
